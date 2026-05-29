@@ -1,16 +1,12 @@
 using UnityEngine;
 
 public class Bullet : MonoBehaviour
-{ public Transform target;
-
-    [Header("Movement")]
+{ 
+    public Transform target;
     public float speed = 10f;
     public float rotateSpeed = 5f;
+    public float lifeTime = 3f;
 
-    [Header("Lifetime")]
-    public float lifeTime = 5f;
-
-    [Header("Destroy Distance")]
     public float hitDistance = 1f;
 
     void Start()
@@ -46,14 +42,20 @@ public class Bullet : MonoBehaviour
 
     void CheckHit()
     {
-        float distance =
-            Vector2.Distance(transform.position, target.position);
+        float distance = Vector2.Distance(transform.position, target.position);
 
         if (distance <= hitDistance)
-        {
-            Destroy(gameObject);
+    {
+        UI winloseUI =
+            FindAnyObjectByType<UI>();
 
+        if (winloseUI != null)
+        {
+            winloseUI.LoseGame();
         }
+
+        Destroy(gameObject);
+    }
     }
 
 }

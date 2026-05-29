@@ -80,7 +80,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 6
   m_MaskInteraction: 0
   m_Sprite: {fileID: 5379323082974078785, guid: a46360a3220be2a4b89c706a306e50cc, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -107,5 +107,5 @@ MonoBehaviour:
   target: {fileID: 0}
   speed: 6
   rotateSpeed: 3
-  lifeTime: 5
+  lifeTime: 3
   hitDistance: 1
