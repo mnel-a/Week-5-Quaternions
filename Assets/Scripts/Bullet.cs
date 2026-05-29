@@ -46,8 +46,7 @@ public class Bullet : MonoBehaviour
 
         if (distance <= hitDistance)
     {
-        UI winloseUI =
-            FindAnyObjectByType<UI>();
+        UI winloseUI = FindAnyObjectByType<UI>();
 
         if (winloseUI != null)
         {
